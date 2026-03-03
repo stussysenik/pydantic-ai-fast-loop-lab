@@ -64,6 +64,20 @@ uv run marimo edit notebooks/pydantic_ai_fast_loop_lab.py
 - enforce slug validity and inventory membership
 - preview redirect URL
 
+## Curry-Howard Proof Code
+
+You asked for \"code is proof\" directly in this repo. Added:
+
+- [proofs/curry_howard.py](proofs/curry_howard.py)
+- [tests/test_curry_howard.py](tests/test_curry_howard.py)
+- [docs/CURRY_HOWARD.md](docs/CURRY_HOWARD.md)
+
+Run the proof tests:
+
+```bash
+.venv/bin/pytest tests/test_curry_howard.py
+```
+
 ## Project Structure
 
 ```text
